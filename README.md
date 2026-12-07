@@ -1,8 +1,12 @@
 # Sepakbola Merdeka
 
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/gdddam/sepakbola-merdeka/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/gdddam/sepakbola-merdeka/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+
 A complete, original 5v5 arcade soccer game that plays offline in a desktop
-browser from its own static files. Built for the make.fun "Make the best
-soccer game" bounty.
+browser from its own static files. Built for the [make.fun "Make the best
+soccer game" bounty](https://make.fun/bounty/best-soccer-game-20261207-1600).
 
 Two neighbourhood teams — **Garuda Merah** (red, yours) against **Komodo
 Biru** (blue, AI) — play two 60-second halves on a floodlit kampung pitch.
